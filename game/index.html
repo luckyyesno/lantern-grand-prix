@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Grand Prix — Moonlit Kart Cup</title>
+<style>
+  html,body{margin:0;height:100%;background:#14102b;overflow:hidden}
+  #wrap{height:100%;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(120% 90% at 50% 0%,#33255e 0%,#191233 55%,#0d0a1f 100%)}
+  canvas{width:min(100vw,168.4vh);aspect-ratio:1280/760;display:block;
+    box-shadow:0 24px 80px rgba(0,0,0,.55);border-radius:6px}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="760"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
